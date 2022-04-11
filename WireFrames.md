@@ -1,6 +1,12 @@
 # / Slash Page
 ![image](https://user-images.githubusercontent.com/92361048/162833580-81568fbb-608b-4961-a37c-d47310e7109a.png)
 
+# /login Login Page
+![image](https://user-images.githubusercontent.com/92361048/162834924-be1a74f5-0824-4c78-98e6-80d3f7dd588b.png)
+
+# /signup Signup Page
+![image](https://user-images.githubusercontent.com/92361048/162835008-e3d30457-5f6e-4240-9744-2824e933e950.png)
+
 # /home Landing after login
 ![image](https://user-images.githubusercontent.com/92361048/162833922-5e253a8d-a77e-4f29-a2f5-529a03b83bc8.png)
 
