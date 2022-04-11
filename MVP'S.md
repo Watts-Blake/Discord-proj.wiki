@@ -11,3 +11,6 @@
 * Logged in users who are a member of a server can view a server
 * Logged in users who are the owner of a server, can create, update and delete a channel
 * Logged in users and server member can read, create, update, and delete a message on a channel.
+
+# 4. Direct Messages
+* Logged in users can read, create, update and delete a direct message/direct message group.
