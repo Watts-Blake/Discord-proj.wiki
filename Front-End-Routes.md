@@ -14,7 +14,7 @@
 * /channels/:channelId
 
 # One DmRoom
-* /dmRooms/:dmRoomId
+* /@me/:dmRoomId
 
 
 
